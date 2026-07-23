@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Novixo — pequeños electrodomésticos prácticos, modernos y pensados para el día a día." />
+  <meta name="theme-color" content="#101827" />
+  <title>Novixo | Tecnología práctica para cada día</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#inicio" aria-label="Novixo inicio">
+        <span class="brand-mark">N</span>
+        <span>NOVIXO</span>
+      </a>
+
+      <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav">
+        <a href="#inicio" data-i18n="navHome">Inicio</a>
+        <a href="#productos" data-i18n="navProducts">Productos</a>
+        <a href="#nosotros" data-i18n="navAbout">Nosotros</a>
+        <a href="#contacto" data-i18n="navContact">Contacto</a>
+        <button class="lang-switch" type="button" aria-label="Cambiar idioma">
+          <span class="lang-es active">ES</span>
+          <span>/</span>
+          <span class="lang-en">EN</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow" data-i18n="eyebrow">PEQUEÑOS ELECTRODOMÉSTICOS · VIDA MÁS FÁCIL</span>
+          <h1 data-i18n="heroTitle">Tecnología práctica para cada día.</h1>
+          <p data-i18n="heroText">
+            En Novixo seleccionamos pequeños electrodomésticos modernos, funcionales y fáciles de usar para simplificar tu rutina.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#productos" data-i18n="discover">Descubrir productos</a>
+            <a class="btn btn-secondary" href="#contacto" data-i18n="contactUs">Contactar</a>
+          </div>
+          <div class="trust-row">
+            <div><strong>ES / EU</strong><span data-i18n="market">Mercado europeo</span></div>
+            <div><strong>24–48h</strong><span data-i18n="response">Respuesta comercial</span></div>
+            <div><strong>B2C / B2B</strong><span data-i18n="solutions">Soluciones flexibles</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Selección de pequeños electrodomésticos">
+          <div class="visual-glow"></div>
+          <div class="product-orbit orbit-one">
+            <div class="device device-fan">
+              <div class="fan-head"><span></span></div>
+              <div class="fan-neck"></div>
+              <div class="fan-base"></div>
+            </div>
+          </div>
+          <div class="product-orbit orbit-two">
+            <div class="device device-kettle">
+              <div class="kettle-lid"></div>
+              <div class="kettle-body"></div>
+              <div class="kettle-handle"></div>
+            </div>
+          </div>
+          <div class="product-orbit orbit-three">
+            <div class="device device-blender">
+              <div class="blender-top"></div>
+              <div class="blender-body"></div>
+              <div class="blender-base"></div>
+            </div>
+          </div>
+          <div class="hero-card">
+            <span data-i18n="featured">Selección Novixo</span>
+            <strong data-i18n="designed">Diseñado para una vida más sencilla</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div class="container benefit-grid">
+        <article>
+          <span class="icon">✓</span>
+          <div>
+            <h3 data-i18n="benefit1Title">Selección funcional</h3>
+            <p data-i18n="benefit1Text">Productos útiles, intuitivos y adaptados al hogar moderno.</p>
+          </div>
+        </article>
+        <article>
+          <span class="icon">◎</span>
+          <div>
+            <h3 data-i18n="benefit2Title">Diseño actual</h3>
+            <p data-i18n="benefit2Text">Estética limpia y soluciones compactas para cualquier espacio.</p>
+          </div>
+        </article>
+        <article>
+          <span class="icon">↗</span>
+          <div>
+            <h3 data-i18n="benefit3Title">Atención cercana</h3>
+            <p data-i18n="benefit3Text">Comunicación directa en español e inglés.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section products" id="productos">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow" data-i18n="categoriesEyebrow">NUESTRAS CATEGORÍAS</span>
+            <h2 data-i18n="categoriesTitle">Productos que encajan en tu día a día</h2>
+          </div>
+          <p data-i18n="categoriesText">Una gama en crecimiento de soluciones para cocina, confort, cuidado personal y hogar.</p>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-art art-kitchen"><span>01</span></div>
+            <div class="product-content">
+              <h3 data-i18n="cat1Title">Cocina</h3>
+              <p data-i18n="cat1Text">Preparación rápida, práctica y eficiente para cada día.</p>
+              <span class="text-link" data-i18n="comingSoon">Catálogo próximamente</span>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-art art-comfort"><span>02</span></div>
+            <div class="product-content">
+              <h3 data-i18n="cat2Title">Confort</h3>
+              <p data-i18n="cat2Text">Soluciones para disfrutar de espacios más agradables.</p>
+              <span class="text-link" data-i18n="comingSoon">Catálogo próximamente</span>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-art art-care"><span>03</span></div>
+            <div class="product-content">
+              <h3 data-i18n="cat3Title">Cuidado personal</h3>
+              <p data-i18n="cat3Text">Dispositivos sencillos para tu rutina de bienestar.</p>
+              <span class="text-link" data-i18n="comingSoon">Catálogo próximamente</span>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-art art-home"><span>04</span></div>
+            <div class="product-content">
+              <h3 data-i18n="cat4Title">Hogar</h3>
+              <p data-i18n="cat4Text">Pequeñas soluciones que marcan una gran diferencia.</p>
+              <span class="text-link" data-i18n="comingSoon">Catálogo próximamente</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="nosotros">
+      <div class="container about-grid">
+        <div class="about-visual">
+          <div class="about-card card-main">
+            <span data-i18n="brandLabel">MARCA</span>
+            <strong>NOVIXO</strong>
+            <p data-i18n="brandCardText">Funcionalidad, diseño y confianza.</p>
+          </div>
+          <div class="about-card card-small">
+            <span>01</span>
+            <p data-i18n="simple">Simple</p>
+          </div>
+          <div class="about-card card-small second">
+            <span>02</span>
+            <p data-i18n="useful">Útil</p>
+          </div>
+        </div>
+
+        <div class="about-copy">
+          <span class="eyebrow" data-i18n="aboutEyebrow">SOBRE NOVIXO</span>
+          <h2 data-i18n="aboutTitle">Menos complicaciones. Más tiempo para ti.</h2>
+          <p data-i18n="aboutText1">
+            Novixo es una marca de Altivo Market, S.L. enfocada en pequeños electrodomésticos para el mercado español y europeo.
+          </p>
+          <p data-i18n="aboutText2">
+            Nuestro objetivo es ofrecer productos funcionales, modernos y accesibles, acompañados de una comunicación clara y un servicio responsable.
+          </p>
+          <div class="values">
+            <div><strong data-i18n="value1">Funcionalidad</strong><span data-i18n="value1Text">Todo producto debe resolver una necesidad real.</span></div>
+            <div><strong data-i18n="value2">Claridad</strong><span data-i18n="value2Text">Información sencilla y atención directa.</span></div>
+            <div><strong data-i18n="value3">Evolución</strong><span data-i18n="value3Text">Una selección que crece con nuestros clientes.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contacto">
+      <div class="container contact-card">
+        <div>
+          <span class="eyebrow light" data-i18n="contactEyebrow">HABLEMOS</span>
+          <h2 data-i18n="contactTitle">¿Tienes una consulta comercial?</h2>
+          <p data-i18n="contactText">Escríbenos para información sobre productos, distribución o colaboración.</p>
+        </div>
+        <div class="contact-info">
+          <a href="mailto:novixoofficial@gmail.com">novixoofficial@gmail.com</a>
+          <a href="tel:+34688166898">+34 688 166 898</a>
+          <span data-i18n="languages">Atención en español e inglés</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="legal-strip">
+      <div class="container legal-grid">
+        <div>
+          <strong>Altivo Market, S.L.</strong>
+          <span>CIF: B88826979</span>
+        </div>
+        <div>
+          <strong data-i18n="registeredBrand">Marca comercial</strong>
+          <span>Novixo</span>
+        </div>
+        <div>
+          <strong data-i18n="contactData">Datos de contacto</strong>
+          <span>novixoofficial@gmail.com · +34 688 166 898</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="#inicio">
+          <span class="brand-mark">N</span><span>NOVIXO</span>
+        </a>
+        <p data-i18n="footerText">Pequeños electrodomésticos para una vida más práctica.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#productos" data-i18n="navProducts">Productos</a>
+        <a href="#nosotros" data-i18n="navAbout">Nosotros</a>
+        <a href="#contacto" data-i18n="navContact">Contacto</a>
+        <button class="modal-link" data-modal="privacy" data-i18n="privacy">Privacidad</button>
+        <button class="modal-link" data-modal="legal" data-i18n="legalNotice">Aviso legal</button>
+      </div>
+      <div class="copyright">© <span id="year"></span> Novixo. <span data-i18n="rights">Todos los derechos reservados.</span></div>
+    </div>
+  </footer>
+
+  <div class="modal" id="privacy" aria-hidden="true">
+    <div class="modal-dialog">
+      <button class="modal-close" aria-label="Cerrar">×</button>
+      <h2 data-i18n="privacyTitle">Política de privacidad</h2>
+      <p data-i18n="privacyText1">Los datos enviados voluntariamente por correo electrónico o teléfono se utilizarán únicamente para responder a la consulta recibida.</p>
+      <p data-i18n="privacyText2">Responsable: Altivo Market, S.L. · CIF B88826979 · novixoofficial@gmail.com.</p>
+    </div>
+  </div>
+
+  <div class="modal" id="legal" aria-hidden="true">
+    <div class="modal-dialog">
+      <button class="modal-close" aria-label="Cerrar">×</button>
+      <h2 data-i18n="legalTitle">Aviso legal</h2>
+      <p>Altivo Market, S.L. · CIF B88826979 · Marca comercial: Novixo.</p>
+      <p data-i18n="legalText">Este sitio web tiene carácter informativo. La información de productos podrá actualizarse antes de su comercialización definitiva.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
